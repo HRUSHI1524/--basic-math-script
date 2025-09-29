@@ -1,0 +1,22 @@
+# --basic-math-script
+a=int(input("enter a number single digit: "))
+b=int(input("enter a number single digit: "))
+c=int(input("enter a number single digit: "))
+print("the addition of these all numbers is")
+print(a+b+c)
+print("the multiplication of these all numbers is")
+print(a*b*c)
+print("the subtraction of these all numbers is")
+print(a-b-c)
+print("the division of these all numbers is")
+if c != 0:
+  print(a/b/c)
+else:
+  print("Cannot divide by zero.")
+print("the squar of these all numbers is")
+print(a**b**c)
+if a % b == 0:
+  print("the remander is ")
+  print(a%b)
+else:
+    print("thank you")
